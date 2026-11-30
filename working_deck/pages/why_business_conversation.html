@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why: Four Pillars of Value | Agentic Transformation</title>
+  <!--
+    Slide 01 of the journey: "Why". Sits between the Executive Overview (page_00)
+    and the sector track the presenter picked there. Next follows deck-domain
+    (upstream | midstream | downstream), defaulting to upstream.
+
+    Message: AI is a business conversation. Agentic transformation creates value
+    on four pillars (the deck's own levers: Productivity, Uptime, Integrity,
+    Recovery). Every agent works on all four. Figures = the Workforce & Workflow
+    board's value model (annual, gross, on stated assumptions).
+  -->
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <link rel="stylesheet" href="../../assets/aurora.css">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('deck-theme') || 'light';
+      if (saved === 'dark') document.documentElement.classList.add('theme-dark');
+    })();
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('theme-dark');
+      if (document.body) document.body.classList.toggle('theme-dark', isDark);
+      localStorage.setItem('deck-theme', isDark ? 'dark' : 'light');
+      updateThemeButtons(!isDark);
+    }
+    function updateThemeButtons(isLight) {
+      document.querySelectorAll('.theme-toggle-btn').forEach(btn => {
+        btn.innerHTML = isLight
+          ? '<span style="font-size: 13px; line-height: 1;">🌙</span><span>Dark Mode</span>'
+          : '<span style="font-size: 13px; line-height: 1;">☀️</span><span>Light Mode</span>';
+      });
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+      updateThemeButtons(!document.documentElement.classList.contains('theme-dark'));
+    });
+  </script>
+  <style>
+    .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; position: relative; margin-top: 64px; }
+    .pillars::before { content: ""; position: absolute; left: 12.5%; right: 12.5%; top: 52px; height: 3px; background: var(--grad-security); opacity: 0.5; border-radius: 2px; }
+    .p { display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; }
+    .p .ic { width: 104px; height: 104px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--surface); border: 2px solid var(--c); box-shadow: 0 18px 40px -18px var(--c); }
+    .p .ic svg { width: 46px; height: 46px; stroke: var(--c); }
+    .p .nm { font-family: var(--font-mono); font-size: clamp(16px, 1.3vw, 20px); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--c-ink); margin-top: 26px; }
+    .p .ds { font-size: clamp(15px, 1.1vw, 17.5px); line-height: 1.55; color: var(--text-dim); margin-top: 14px; max-width: 290px; }
+    .c1 { --c: var(--cat-1); --c-ink: var(--cat-1-ink); } .c2 { --c: var(--cat-3); --c-ink: var(--cat-3-ink); }
+    .c3 { --c: var(--cat-2); --c-ink: var(--cat-2-ink); } .c4 { --c: var(--cat-5); --c-ink: var(--cat-5-ink); }
+  </style>
+</head>
+<body style="background: var(--canvas); color: var(--text-muted); font-family: var(--font-display);">
+
+  <header class="executive-top-nav" style="backdrop-filter: blur(20px); background: rgba(248, 249, 252, 0.85); border-bottom: 1px solid var(--border-subtle); padding: 14px max(24px, 4vw); position: fixed; top: 0; left: 0; right: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center;">
+    <a href="../../index.html" style="display: flex; align-items: center; gap: 14px; text-decoration: none;">
+      <img src="../../assets/media/wip/image25.png" alt="Google Cloud" style="height: 32px; width: auto;">
+      <div style="width: 1px; height: 20px; background: var(--surface-sunk);"></div>
+      <span style="font-family: var(--font-mono); font-size: 11.5px; font-weight: 700; color: var(--text); letter-spacing: 1.5px; text-transform: uppercase;">STAGE 01 // AI IS A BUSINESS CONVERSATION</span>
+    </a>
+    <nav style="display: flex; align-items: center; gap: 16px;">
+      <button class="theme-toggle-btn" onclick="toggleTheme()" title="Switch theme"><span style="font-size: 13px; line-height: 1;">🌙</span><span>Dark Mode</span></button>
+      <a href="page_00.html" style="font-family: var(--font-display); font-size: 13.5px; font-weight: 700; color: var(--text-dim); text-decoration: none; padding: 4px 10px; border-radius: 6px; background: var(--surface-sunk);">← Prev Page</a>
+      <span style="font-family: var(--font-mono); font-size: 13px; color: var(--g-blue); font-weight: 700;">01 / 16</span>
+      <a href="../upstream/01_capital_reality.html" data-track-next style="font-family: var(--font-display); font-size: 13.5px; font-weight: 700; color: var(--blue-ink); text-decoration: none; padding: 4px 10px; border-radius: 6px; background: rgba(49, 134, 255, 0.10);">Next Page →</a>
+      <a href="../../index.html" style="font-family: var(--font-display); font-size: 12.5px; font-weight: 700; color: #000; background: #FFF; padding: 6px 14px; border-radius: 20px; text-decoration: none; margin-left: 8px;">All Slides ↗</a>
+    </nav>
+  </header>
+
+  <main id="viewport-scaler" style="padding-top: 60px;">
+    <section class="slide narrative-stage" style="min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 100px max(24px, 4vw); position: relative; background: var(--canvas);">
+      <div class="editorial-container" style="max-width: 1440px; margin: 0 auto; width: 100%; position: relative; z-index: 2;">
+
+        <h2 style="font-family: var(--font-display); font-size: clamp(40px, 4.6vw, 66px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: var(--text); margin: 0 0 18px 0;">
+          AI is a <span class="au-display-grad">business conversation</span>
+        </h2>
+
+        <p style="font-size: clamp(18px, 1.5vw, 24px); line-height: 1.5; color: var(--text-dim); margin: 0; max-width: 1200px;">
+          Agentic transformation creates value on four pillars, Productivity, Uptime, Integrity and Recovery, <strong style="color: var(--text);">increasing revenue</strong>, <strong style="color: var(--text);">decreasing cost</strong> and <strong style="color: var(--text);">building robust financial and people governance</strong>.
+        </p>
+
+        <div class="pillars">
+          <div class="p c1">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+            <div class="nm">Productivity</div>
+            <div class="ds">Expert hours back on expert work. Moves opex and cost per barrel.</div>
+          </div>
+          <div class="p c2">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div>
+            <div class="nm">Uptime</div>
+            <div class="ds">Production and throughput not lost. Moves NPT % and on-stream factor.</div>
+          </div>
+          <div class="p c3">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+            <div class="nm">Integrity</div>
+            <div class="ds">Losses avoided before they happen. Moves process-safety events and loss of containment.</div>
+          </div>
+          <div class="p c4">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div>
+            <div class="nm">Recovery</div>
+            <div class="ds">Barrels found, recovered and booked. Moves recovery factor and reserves replacement.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="floating-dock" style="display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: var(--surface-sunk); border: 1px solid var(--border-hairline); border-radius: 30px; backdrop-filter: blur(12px); box-shadow: 0 10px 30px rgba(18,19,23,.14); position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 1000;">
+    <a href="page_00.html" style="background: var(--surface-sunk); border: 1px solid var(--border); color: var(--text-muted); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; text-decoration: none;">◀</a>
+    <div style="font-family: var(--font-mono); font-size: 13.5px; font-weight: 700; color: var(--text-muted); white-space: nowrap;">STAGE 01 // AI IS A BUSINESS CONVERSATION</div>
+    <a href="../upstream/01_capital_reality.html" data-track-next style="background: var(--g-blue); border: none; color: #FFF; padding: 7px 16px; border-radius: 20px; font-family: var(--font-display); font-size: 14px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px;"><span>Next Page</span><span>▶</span></a>
+  </aside>
+<script>
+  /* Next goes to the sector track chosen on the Executive Overview (deck-domain). */
+  (function () {
+    var d = ""; try { d = (localStorage.getItem("deck-domain") || "").toLowerCase(); } catch (e) {}
+    if (["upstream", "midstream", "downstream"].indexOf(d) === -1) d = "upstream";
+    document.querySelectorAll("[data-track-next]").forEach(function (a) { a.href = "../" + d + "/01_capital_reality.html"; });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") { e.preventDefault(); location.href = "../" + d + "/01_capital_reality.html"; }
+      if (e.key === "ArrowLeft" || e.key === "PageUp") { location.href = "page_00.html"; }
+    });
+  })();
+</script>
+</body>
+</html>
